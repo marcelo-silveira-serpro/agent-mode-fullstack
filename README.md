@@ -36,18 +36,34 @@ Simplesmente copie o exercício para sua conta, então dê ao seu Octocat favori
 
 Ao copiar o exercício, recomendamos as seguintes configurações:
 
-- Para proprietário, escolha sua conta pessoal ou uma organização para hospedar o repositório.
 
-- Recomendamos criar um repositório público, pois repositórios privados usarão minutos do Actions.
 
-Se o exercício não estiver pronto em 20 segundos, verifique a aba "Actions" do seu repositório (ou visite `https://github.com/<SEU-USUARIO>/<SEU-REPO>/actions`).
 
-- Verifique se um job está sendo executado. Às vezes simplesmente demora um pouco mais.
 
-- Se a página mostrar um job que falhou, por favor envie uma issue. Legal, você encontrou um bug! 🐛
 
 </details>
-
 ---
 
+
+## API de Produtos (exemplo)
+
+O repositório contém um exemplo simples de backend em Node.js localizado em `app/backend`. A API expõe um endpoint `GET /products` que retorna uma lista mockada de produtos com o formato `{ id, title, price }`.
+
+Como executar localmente:
+
+```bash
+# instalar dependências do backend
+npm install --prefix app/backend
+
+# iniciar o servidor
+npm --prefix app/backend start
+```
+
+Teste rápido:
+
+```bash
+curl http://localhost:3000/products
+```
+
+Consulte [app/backend/README.md](app/backend/README.md) para mais detalhes.
 &copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
